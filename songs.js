@@ -13,7 +13,7 @@ const singerData = {
     color: "#F0F0F5" 
   },
    "笹木咲": { 
-    icon: "https://pbs.twimg.com/profile_images/2074408555466436608/WzNA_hOc_400x400.jpg", 
+    icon: "https://pbs.twimg.com/profile_images/2123030945158873088/h-WCEwDi_400x400.jpg", 
     color: "#EF9AAF" 
   },
   "戌亥とこ": { 
@@ -173,7 +173,7 @@ const singerData = {
     color: "#7D3CAF" 
   },
 "デレム・カド": { 
-    icon: "https://pbs.twimg.com/profile_images/2085544131150172160/t0PzQQ6I_400x400.jpg", 
+    icon: "https://pbs.twimg.com/profile_images/2117473035469078528/RBEt7z9y_400x400.jpg", 
     color: "#F6D4DF" 
   },
   "愛園愛美": { 
