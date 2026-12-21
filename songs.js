@@ -3834,7 +3834,7 @@ customThumbnail:"https://prcdn.freetls.fastly.net/release_image/30865/1306/30865
    singers: ["渡会雲雀","風楽奏斗","四季凪アキラ","セラフ・ダズルガーデン"],
    group: ["VOLTACTION"],
   tags: ["オリジナル曲"],
-    youtube: "https://music.youtube.com/watch?v=UkQ4-uLuFV8&si=Pz-UXoxnEgLdJNQm",
+    youtube:"https://youtu.be/MOH3EqHU0hs?si=U_5qn5Tx07lhQfj5",
 },
 { id:378,
     title:"泣いていたんだ",
