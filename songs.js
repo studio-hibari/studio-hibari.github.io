@@ -1,11 +1,11 @@
 // 歌唱者データ（画像URL・フレーム色）
 const singerData = {
   "渡会雲雀": { 
-    icon: "https://pbs.twimg.com/profile_images/1755116040751857664/L5k7G0GP_400x400.jpg", 
+    icon: "https://yt3.googleusercontent.com/aWEFJyI7Z6HdwGNwm1GRfWv-srsmeAsROYq-hDeXa_yQlGPJ-3bhCQRWb-DtXziW65li0E4-=s160-c-k-c0x00ffffff-no-rj", 
     color: "#CD3764" 
   },
   "不破湊": { 
-    icon: "https://pbs.twimg.com/profile_images/1780798620897615872/p7GEFyPW_400x400.jpg", 
+    icon: "https://yt3.googleusercontent.com/ytc/AIdro_k17CVzPDI7wtJ4a74xH2zXKK7pGwbmvf_GSRMqjYsmo_U=s160-c-k-c0x00ffffff-no-rj", 
     color: "#BF69F4" 
   },
   "風楽奏斗": { 
@@ -420,7 +420,54 @@ const singerData = {
     icon: "https://pbs.twimg.com/profile_images/2117188121024712704/vNlDwLdq_400x400.jpg", 
     color: "#B14D4D" 
     },
-
+      "樋口楓": { 
+    icon: "https://pbs.twimg.com/profile_images/1756331331351666688/KOnQTFEf_400x400.jpg", 
+    color: "#FBAF71" 
+    },
+ "皇れお": { 
+    icon: "https://pbs.twimg.com/profile_images/2039332726357266432/CtLf2b-j_400x400.jpg", 
+    color: "#EEB1CC" 
+    },
+ "フィナーナ 竜宮": { 
+    icon: "https://pbs.twimg.com/profile_images/2123801754349228032/7WpGbn7M_400x400.jpg", 
+    color: "#35D9AD" 
+    },
+     "エリーラ ペンドラ": { 
+    icon: "https://pbs.twimg.com/profile_images/1931482978665795584/Bs_3hdNF_400x400.jpg", 
+    color: "#95C8D8" 
+    },
+     "ミリー・パフェ": { 
+    icon: "https://pbs.twimg.com/profile_images/2131649241642659841/_amUsrbj_400x400.jpg", 
+    color: "#FEBC87" 
+    },
+     "ルカ・カネシロ": { 
+    icon: "https://pbs.twimg.com/profile_images/1776021216094248960/LlIsqSfF_400x400.jpg", 
+    color: "#D4AF37" 
+    },
+     "ヴォックス・アクマ": { 
+    icon: "https://pbs.twimg.com/profile_images/2041036705554137088/sKDkz16u_400x400.jpg", 
+    color: "#960018" 
+    },
+     "浮奇・ヴィオレタ": { 
+    icon: "https://yt3.googleusercontent.com/EOhdbdcntWg50PqiDk5wqe1c29qx3Cb7LTKYgco4EDBVFSedPSzfULwlB7uxrgXMK8g7xFumnQ=s160-c-k-c0x00ffffff-no-rj", 
+    color: "#B600FF" 
+    },
+     "スカーレ ヨナグニ": { 
+    icon: "https://yt3.googleusercontent.com/2CVK0cKnt9xYLol27q9gmPGmDrL67w0BKvcvHmelALnWLl3EDS6YssvuE2-UTlF9UKiA_E7LPw=s160-c-k-c0x00ffffff-no-rj", 
+    color: "#E60012" 
+    },
+     "ベンタクロウ ブリンガー": { 
+    icon: "https://yt3.googleusercontent.com/5C2Pd2GdbBFGmWqv1H4RBtBPppTYvY7Bcpad_iuOuNQC4dJm45NB53lNnCuUMVLMkYT3e50_yA=s160-c-k-c0x00ffffff-no-rj", 
+    color: "#8728E1" 
+    },
+     "クララ チャームウッド": { 
+    icon: "https://yt3.googleusercontent.com/yISktHCzo0skZF_iLlad_DcZs5GBZtPNbykgaJaHSEc5NXuOlL1pQ8v73KUnW6DJiwUx3xSy0w=s160-c-k-c0x00ffffff-no-rj", 
+    color: "#DFCDBF" 
+    },
+     "ケイリクス・デボネア": { 
+    icon: "https://yt3.googleusercontent.com/vSNfGh98Eg-eOYukdn9YcFuzY-i0cRQ0cJGv3JUFiW2v6-Pcx092CXt1KPR_k2QI2aoGgREQbA=s160-c-k-c0x00ffffff-no-rj", 
+    color: "#CDCD00" 
+    },
 
 
 };
@@ -3906,6 +3953,14 @@ youtube: "",
    singers: ["渡会雲雀","レンゾット"],
   tags: ["歌ってみた","コラボ","再生リスト未追加"],
     youtube: "https://youtu.be/Tl_ExPBeiMw?si=h2TRnyWamQaug59H",
+},
+{ id:388,
+   title:"シルエット",
+    artist: "KANA-BOON",
+    date: "2026-12-28",
+   singers: ["渡会雲雀","加賀美ハヤト","樋口楓","剣持刀也","町田ちま","リゼ・ヘルエスタ","星川サラ","不破湊","フレン・E・ルスタリオ","甲斐田晴","佐伯イッテツ","珠乃井ナナ","早乙女ベリー","皇れお","フィナーナ 竜宮","エリーラ ペンドラ","ペトラ グリン","ミリー・パフェ","ルカ・カネシロ","ヴォックス・アクマ","闇ノシュウ","浮奇・ヴィオレタ","スカーレ ヨナグニ","狂蘭メロコ","ベンタクロウ ブリンガー","クロード・クローマーク","クララ チャームウッド","ケイリクス・デボネア"],
+  tags: ["歌ってみた","コラボ","再生リスト未追加"],
+    youtube: "https://youtu.be/BWpjj4fbIGg?si=mW10mdAyeUVJ-36Y",
 },
 
 
