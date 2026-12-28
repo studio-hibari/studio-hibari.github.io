@@ -9,23 +9,23 @@ const singerData = {
     color: "#BF69F4" 
   },
   "風楽奏斗": { 
-    icon: "https://pbs.twimg.com/profile_images/1755118742298865664/1gFLQ813_400x400.jpg", 
+    icon: "https://yt3.googleusercontent.com/oZ33Q5iMwNyfcqODF2zw65lDve4sZOK6L0Co0rPUb96qZbyVqPF5a8scUNC7-FIvChDSO1EdUNY=s160-c-k-c0x00ffffff-no-rj", 
     color: "#F0F0F5" 
   },
    "笹木咲": { 
-    icon: "https://pbs.twimg.com/profile_images/2123030945158873088/h-WCEwDi_400x400.jpg", 
+    icon: "https://yt3.googleusercontent.com/lGjrbB1xxZO6b8T7fqVzYJ5PZueT4pGemitpRzuK-q3afjmS_7lDnVGXpV00UK3hyUIqywkcCg=s160-c-k-c0x00ffffff-no-rj", 
     color: "#EF9AAF" 
   },
   "戌亥とこ": { 
-    icon: "https://pbs.twimg.com/profile_images/1630523710661869569/Tau_ykbA_400x400.jpg", 
+    icon: "https://yt3.googleusercontent.com/mAVvYycYugOwsRena2BMCbGTYN7Saf3gv5Q9t38eqv_abA7djd-0WEPfRlqrzl8T4QWduoWtgA=s160-c-k-c0x00ffffff-no-rj", 
     color: "#92F3A4" 
   },
    "ナラ・ハラマウン": { 
-    icon: "https://pbs.twimg.com/profile_images/1629914013806084096/UgDme-J9_400x400.jpg", 
+    icon: "https://yt3.googleusercontent.com/n9ABdhrEx1fyT-Ea_8Ck1cBLPCZSytiGeZkJUBpsO1UNQZ0UHn_Mg2YJFOfgX1bFmoiesE62Gr4=s160-c-k-c0x00ffffff-no-rj", 
     color: "#26C2CD" 
   },
   "レザ・アファンルナ": { 
-    icon: "https://pbs.twimg.com/profile_images/1708142642629120000/nM3eLhFs_400x400.jpg", 
+    icon: "https://yt3.googleusercontent.com/L9pvv5YXYy6CPhhIrVhhJ2HWNamSM13HPHKU_iWeun38G_CUyLwylbD_AgU3MRcPou6NMDztNQ=s160-c-k-c0x00ffffff-no-rj", 
     color: "#765CB8" 
   },
    "Nox": { 
@@ -33,215 +33,211 @@ const singerData = {
     color: "#41877F" 
     },
    "阿萨（アザ）": { 
-    icon: "https://pbs.twimg.com/profile_images/1716029682188185600/_ZlCXXiS_400x400.jpg", 
+    icon: "https://yt3.googleusercontent.com/_ZSER0r_ggwAq9GFTYTaN_U3h8UMzrGiMR-u0Hp2pQ3WwQn2979aS371k_uLYFiJxgZT9ysYmw=s160-c-k-c0x00ffffff-no-rj", 
     color: "#B8E994" 
  },
 "セフィナ": { 
-    icon: "https://pbs.twimg.com/profile_images/2039256693067153408/vPr3fos-_400x400.jpg", 
+    icon: "https://yt3.googleusercontent.com/EFFvEx82WssTKupmqDzsIU_yv_4cP0OgrpvQSkkeAKd4_zi3XDhDPnTnr643ZgU_V_4509loAw=s160-c-k-c0x00ffffff-no-rj", 
     color: "#C92235" 
   },
   "ミン・スゥーハ": { 
-    icon: "https://pbs.twimg.com/profile_images/1932190326116306944/gmLBTMnI_400x400.jpg", 
+    icon: "https://yt3.googleusercontent.com/e5PU_lA5Hc9dxAlqHC5TJHabbBkfdLNiuulZj3EGagP_ZaDZH1I9JlvuP94MfjslHdJEuAiUmA=s160-c-k-c0x00ffffff-no-rj", 
     color: "#5AC8FF" 
   },
    "ペトラ グリン": { 
-    icon: "https://pbs.twimg.com/profile_images/2040461681877528576/sV0yKmIg_400x400.jpg", 
+    icon: "https://yt3.googleusercontent.com/CmjALbJAoRNLxzKeFfTguncybte4R5GXG7Nj_QPi7aGsEHvxSCBePEbSbyT_cpLDvLr153Gt=s160-c-k-c0x00ffffff-no-rj", 
     color: "#FFAE42" 
   },
   "長尾景": { 
-    icon: "https://pbs.twimg.com/profile_images/1643256735686361092/YnotNczQ_400x400.jpg", 
+    icon: "https://yt3.googleusercontent.com/0lwMTVyM03cDQvQmIe1JQXUE_YSnhsTMG2Q07Hksq9FCuvefNBj-y3yxGUXe_36GDSj2LiFOia8=s160-c-k-c0x00ffffff-no-rj", 
     color: "#625DA1" 
   },
    "闇ノシュウ": { 
-    icon: "https://pbs.twimg.com/profile_images/1775974351470211072/vhaxLHTt_400x400.jpg", 
+    icon: "https://yt3.googleusercontent.com/w2LaS4ankJlkf3FdjHJVSWBOTAHYfsC-RcEi95NOrgcChjJG6Lz3x_b7UPQBiZ_1HJt_GemBeR8=s160-c-k-c0x00ffffff-no-rj", 
     color: "#A660A7" 
   },
   "弦月藤士郎": { 
-    icon: "https://pbs.twimg.com/profile_images/1557169586256355328/V32RK4IS_400x400.jpg", 
+    icon: "https://yt3.googleusercontent.com/h2j_eoHZYMsRr6LetuyZMDXJVnXRKMCCM4gxApJF0g0TjZbjLSCz5pnh-1DCZVRpAiKfyREa=s160-c-k-c0x00ffffff-no-rj", 
     color: "#B43246" 
   },
   "四季凪アキラ": { 
-    icon: "https://pbs.twimg.com/profile_images/1806677951574163456/7aaj_7oT_400x400.jpg", 
+    icon: "https://yt3.googleusercontent.com/S-CyyP5oLJSTRo-a2N-EGMuwXMQfGwl9Mf0mCFDfcOBLE3VVhslsEtfL5UKQUxwK9WvI2CY0=s160-c-k-c0x00ffffff-no-rj", 
     color: "#235AAA" 
   },
   "甲斐田晴": { 
-    icon: "https://pbs.twimg.com/profile_images/1509697646872924166/jLBki8xD_400x400.jpg", 
+    icon: "https://yt3.googleusercontent.com/XSW6DhbQaMcBBO8oU5p5FH55Yqp3M_wrjGTbJYVT68jlf4MjoZaISXqdeyXtEFheWiyfxPVTQw=s160-c-k-c0x00ffffff-no-rj", 
     color: "#4DD7E3	" 
   },
   "セラフ・ダズルガーデン": { 
-    icon: "https://pbs.twimg.com/profile_images/1755122006478245888/T3OIxNOw_400x400.jpg", 
+    icon: "https://yt3.googleusercontent.com/WQWhoRjo3ctqsgi8JjJlnuXO_4WlnxQsoKiCdao4-119zULaqNAbV8U-Y9B2lJMH9YeNTHly=s160-c-k-c0x00ffffff-no-rj", 
     color: "#DC3C41" 
   },
   "天ヶ瀬むゆ": { 
-    icon: "https://pbs.twimg.com/profile_images/1815090914018344960/DmKosqGv_400x400.jpg", 
+    icon: "https://yt3.googleusercontent.com/LlUUKedTzGxcbXIEe2funATv0h0hxsK5dhwRbZ26sQ-pnMjO2WOLqFCZR0lAOKYaDcnfymTj5Hw=s160-c-k-c0x00ffffff-no-rj", 
     color: "#FA5578" 
   },
   "海妹四葉": { 
-    icon: "https://pbs.twimg.com/profile_images/1743485706885079040/Oy0Ne3BJ_400x400.png", 
+    icon: "https://yt3.googleusercontent.com/pdRQWJyoMMMe8xftVzHxnDuXYzQwTjRs6MmXtfZ0j5yi2da6InwwC7r-VU26plKI0pSNZpAlew=s160-c-k-c0x00ffffff-no-rj", 
     color: "#FFE632" 
   },
   "鏑木ろこ": { 
-    icon: "https://pbs.twimg.com/profile_images/1907054998527307776/8hUv9mD3_400x400.jpg", 
+    icon: "https://yt3.googleusercontent.com/x5jFUEyUsMGOCGmPfMKtJ0-vuzJjV6vlGPhf7mpBWNUjJ6DC8_xdp-SoKcYHAPl3mI3KIRI8=s160-c-k-c0x00ffffff-no-rj", 
     color: "#198CAA" 
   },
   "先斗寧": { 
-    icon: "https://pbs.twimg.com/profile_images/2007426788159610880/Pm6SvKfC_400x400.jpg", 
+    icon: "https://yt3.googleusercontent.com/j83rfe00sJHgBJ2G_LtmDyBeDprMBoK2px7Grj_96SSC4bHdV-9cPBLEB6NawuIKMu3x8Or6G-k=s160-c-k-c0x00ffffff-no-rj", 
     color: "#5A7DFF" 
   },
   "緑仙": { 
-    icon: "https://pbs.twimg.com/profile_images/1843924637895536641/ERQJLUHQ_400x400.jpg", 
+    icon: "https://yt3.googleusercontent.com/gqKMT95qDCACrpgG3iGrTOfELcpwIkIao4PFK-3vnmQusaS_1RW7yxjBXOVpXs3B_iNOegIT=s160-c-k-c0x00ffffff-no-rj", 
     color: "#5DCCAB" 
   },
   "リゼ・ヘルエスタ": { 
-    icon: "https://pbs.twimg.com/profile_images/1644181526501031938/u8YZw8ds_400x400.jpg", 
+    icon: "https://yt3.googleusercontent.com/4l4itq_UUNzlOrU1ZYvi9HtvgGooUD4ez9G_HV9dVo-igpzXjv0RqZIFEIRbFY8s9uq4CAIY=s160-c-k-c0x00ffffff-no-rj", 
     color: "#42FFFF" 
   },
   "西園チグサ": { 
-    icon: "https://pbs.twimg.com/profile_images/2078062239945510912/i1N26QKj_400x400.jpg", 
+    icon: "https://yt3.googleusercontent.com/6JihrN90Qv35zVpSd4RGgFMRwokH7lGZnIRnsM-e7NmMkKF36nMcDE23rFQmkkq0qQBPD4NuwGM=s160-c-k-c0x00ffffff-no-rj", 
     color: "#3A8FB7" 
   },
   "レイン・パターソン": { 
-    icon: "https://pbs.twimg.com/profile_images/1747486600223965184/en8hMQsl_400x400.jpg", 
+    icon: "https://yt3.googleusercontent.com/1fYjvgJs9JX0cTvlhOSOyW4TSRLnUb-5qgz9kKKIyNRgZ16Kxw75gV_u1fJZafUSpq3caTjuSw=s160-c-k-c0x00ffffff-no-rj", 
     color: "#F74848" 
   },
   "星川サラ": { 
-    icon: "https://pbs.twimg.com/profile_images/1906907112892157952/MTbEHxlU_400x400.jpg", 
+    icon: "https://yt3.googleusercontent.com/ytc/AIdro_mWoZ_onsr56ZbnQQ21cnkYPfKTMJNHN3UOc1lmr44mTuc=s160-c-k-c0x00ffffff-no-rj", 
     color: "#FAB80D" 
   },
 "葉加瀬冬雪": { 
-    icon: "https://pbs.twimg.com/profile_images/1907056079336554496/FaXEwfsZ_400x400.jpg", 
+    icon: "https://yt3.googleusercontent.com/ytc/AIdro_mBtaZj_2mhvSw3m8It2vul3zxBDhTNe31PkSPU8UNWWA=s160-c-k-c0x00ffffff-no-rj", 
     color: "#EEFFFF" 
   },
   "ましろ爻": { 
-    icon:"https://pbs.twimg.com/profile_images/1544254778678865920/4aqMJzdr_400x400.jpg", 
+    icon:"https://yt3.googleusercontent.com/n_OA_Z82gAe9O5RrJYAlqtV4fbTK-RlikfEd7uEfd3hEyhl2yDQeuQjpwLPSXyU9f4n8bX-LYwQ=s160-c-k-c0x00ffffff-no-rj", 
     color:"#1E2232" 
   },
   "樋口楓": { 
-    icon: "https://pbs.twimg.com/profile_images/1756331331351666688/KOnQTFEf_400x400.jpg", 
+    icon: "https://yt3.googleusercontent.com/8IvNB1yT48uO5JrmJ5aKP5DO3oAydtZ2PSyFq7Z-HLpgkAUvsf9O552DbSfkgD_q0CbHvMjeSA=s160-c-k-c0x00ffffff-no-rj", 
     color: "#FBAF71" 
   },
   "町田ちま": { 
-    icon: "https://pbs.twimg.com/profile_images/1893277715194695680/SowLuRol_400x400.jpg", 
+    icon: "https://yt3.googleusercontent.com/aMXcrlHw-v17QYLPwCpz7dlFYWEQTOrHEgF3yn8LRYYtiJdY7uaXcEFWlQ3MfDeMlMCD6Tkh8G0=s160-c-k-c0x00ffffff-no-rj", 
     color: "#80C8EF" 
   },
  "三枝明那": { 
-    icon: "https://pbs.twimg.com/profile_images/1660981075026526208/WbFMkeLR_400x400.jpg", 
+    icon: "https://yt3.googleusercontent.com/1gWkGOLFKaJmO5TnkdQGTSaelBY-lRtgPoo8ZS_bk_4vJt7wZ1ZT-k6MH60Ia-Oq9bgQVvlTyw=s160-c-k-c0x00ffffff-no-rj", 
     color: "#F03C32" 
   },
     "イブラヒム": { 
-    icon: "https://pbs.twimg.com/profile_images/1221692992613842945/Sjax9T-b_400x400.jpg", 
+    icon: "https://yt3.googleusercontent.com/ytc/AIdro_mC1q8AaP5W2ghB1jLd0q0y3T8TUxvpIyE3vFmOtuF-1E4=s160-c-k-c0x00ffffff-no-rj", 
     color: "#7CA1F0" 
   },
     "ローレン・イロアス": { 
-    icon: "https://pbs.twimg.com/profile_images/1416860122400260098/XQ6OGZhK_400x400.jpg", 
+    icon: "https://yt3.googleusercontent.com/Qquqkmt5fFj3F-dtO2J9uR7IykqlfU00Ujv0vVm5qkQdpoupnuS14FIAJP4Zkxf46SyLPJic=s160-c-k-c0x00ffffff-no-rj", 
     color: "#C10E49" 
   },
    "ジョー・力一": { 
-    icon: "https://pbs.twimg.com/profile_images/2061098386229743616/-4bD6juC_400x400.jpg", 
+    icon: "https://yt3.googleusercontent.com/ROBxY7XsHsyciykqX-RloV3adi7WlMviJJNf_aHFr20x_IG6mEigiZmwVHCmz5UYPPyqIKOokg=s160-c-k-c0x00ffffff-no-rj", 
     color: "#D598DD" 
   },
   "ルンルン": { 
-    icon: "https://pbs.twimg.com/profile_images/2069386314081034240/_4mudUio_400x400.jpg", 
+    icon: "https://yt3.googleusercontent.com/L9FU9DSo-1kAkkDrVU2IvftjWPRrED8H35Yl63NcMaDCo5TVBG_ngeaV1_3-O4swEim3GisoPl8=s160-c-k-c0x00ffffff-no-rj", 
     color: "#D8E9FC" 
   },
   "北見遊征": { 
-    icon: "https://pbs.twimg.com/profile_images/1817905701999775744/NdTY_VJf_400x400.png", 
+    icon: "https://yt3.googleusercontent.com/RGOFsNbuxwueJwCb8q9h6tji7XwRadNvxgfqV9AuprLp_y2yDIQXybA_bGBRBdqXA6_esKFLDJY=s160-c-k-c0x00ffffff-no-rj", 
     color: "#FF6E1E" 
   },
   "珠乃井ナナ": { 
-    icon: "https://pbs.twimg.com/profile_images/2070115316433391616/4FN2-Ky4_400x400.jpg", 
+    icon: "https://yt3.googleusercontent.com/w-zj-LtVLKlWMy1zPPUh1e0alK24yF1cnM8SmuvohQkDYpXNk6aQDiqPMB9Z9OZ3ss3Kx1BuFj8=s160-c-k-c0x00ffffff-no-rj", 
     color: "#63AED9" 
   },
   "ドーラ": { 
-    icon: "https://pbs.twimg.com/profile_images/2017630619816366080/2HLV6h8L_400x400.jpg", 
+    icon: "https://yt3.googleusercontent.com/ytc/AIdro_lhYG4sK8nzyhknFqTpq23-g2GWZ3cOaCC-TJ-3NpJgubM=s160-c-k-c0x00ffffff-no-rj", 
     color: "#A83E4A" 
   },
   "佐伯イッテツ": { 
-    icon: "https://pbs.twimg.com/profile_images/1641252046300155904/4htSThlZ_400x400.png", 
+    icon: "https://yt3.googleusercontent.com/4qnmsfZZXzXPkwb2y3cpKoTssjpp6u8Ss9Jc42EGmTuH_xWAOi8fjHNV7ailW49aGWQoHF75QA=s160-c-k-c0x00ffffff-no-rj", 
     color: "#8C4664" 
   },
   "天宮こころ": { 
-    icon: "https://pbs.twimg.com/profile_images/1809637363762753539/UyEo6SBO_400x400.jpg", 
+    icon: "https://yt3.googleusercontent.com/TBUgaVyLPLbues92Hj5HoxOVfKoFM8R_2Izmc6QsybDLJm8j9FjBvucA3xVF1Agq-oDLzsPGtA=s160-c-k-c0x00ffffff-no-rj", 
     color: "#C5EDFF" 
   },
   "ハナ・マキア": { 
-    icon: "https://pbs.twimg.com/profile_images/2013573779058774017/tcjwvUQA_400x400.jpg", 
+    icon: "https://yt3.googleusercontent.com/NKxdKXFr34YhNGCpoB1QNWyVXz8nqg5oIrEN5Gf6ow4jZQHOUDcqN_9_txx1f3yen0ZtrEc-PdY=s160-c-k-c0x00ffffff-no-rj", 
     color: "#FFEFD5" 
   },
   "クロード・クローマーク": { 
-    icon: "https://pbs.twimg.com/profile_images/1907294622738722816/X6WxBm4l_400x400.jpg", 
+    icon: "https://yt3.googleusercontent.com/4O7928d6TiB2RF5jP7catoW5gNvMvShoustXU5uNoBdcnAtwvOWMadpFmQV42zSrgDgAEpKqUw=s160-c-k-c0x00ffffff-no-rj", 
     color: "#7D3CAF" 
   },
 "デレム・カド": { 
-    icon: "https://pbs.twimg.com/profile_images/2117473035469078528/RBEt7z9y_400x400.jpg", 
+    icon: "https://yt3.googleusercontent.com/-R4wHYhnP-1VzSLO5IX-gtEtj7yxOicIKnxGHnyv7g5bUmyelPZOJnEplTiPsFQtHdUzHX0MuA=s160-c-k-c0x00ffffff-no-rj", 
     color: "#F6D4DF" 
   },
   "愛園愛美": { 
-    icon: "https://pbs.twimg.com/profile_images/1480050423180689409/dzE-XRlt_400x400.jpg", 
+    icon: "https://yt3.googleusercontent.com/VTVtGIQNL5L5sm6aSKOd9MpBA8ZmfFZqrfsOJEGZbPdlUF1ZSpQfb5qOnvwWLOdFodxfzBxxig=s160-c-k-c0x00ffffff-no-rj", 
     color: "#F98FB7" 
   },
   "ロゼミ・ラブロック": { 
-    icon: "https://pbs.twimg.com/profile_images/1955335116491739137/-d_gZDDt_400x400.jpg", 
+    icon: "https://yt3.googleusercontent.com/4Ay8lJB9IAcN9YF0xH5k_NywDJi2OJsxqIdtSj9qA7V8CYIOpf7P7Py0sRuZIxVCgaKyCg4MOUE=s160-c-k-c0x00ffffff-no-rj", 
     color: "#DC3753" 
   },
   "レンゾット": { 
-    icon: "https://pbs.twimg.com/profile_images/1590553426727145472/TEG1G71v_400x400.jpg", 
+    icon: "https://yt3.googleusercontent.com/ZvpWDidOvm_9UnejMCODc3culF4kl6S5habu5ZcO6beczmcYE2kkcB6JEjOQOCOp_0_fV1_5HA=s160-c-k-c0x00ffffff-no-rj", 
     color: "#429B76" 
   },
   "家長むぎ": { 
-    icon: "https://pbs.twimg.com/profile_images/2049100266704924673/-aSq1DN8_400x400.jpg", 
+    icon: "https://yt3.googleusercontent.com/_fUZxT1KCjUNDiLRUiWhDZhyV3CabTOjqYe2WeLu08K_NmjyQ7g5-oTLlhSygtagBzeuj8q--8c=s160-c-k-c0x00ffffff-no-rj", 
     color: "#FF899D" 
   },
    "宇志海いちご": { 
-    icon: "https://pbs.twimg.com/profile_images/1139817243879997445/zpQsnX2L_400x400.jpg", 
+    icon: "https://yt3.googleusercontent.com/ytc/AIdro_kc0hX3nCALRFlTu-ifTZFRFWpCmShPt2AONjUEK8BDBQ=s160-c-k-c0x00ffffff-no-rj", 
     color: "#FFCACE" 
   },
 "ギルザレンⅢ世": { 
-    icon: "https://pbs.twimg.com/profile_images/1509916138549157892/PGR0Irnt_400x400.jpg", 
+    icon: "https://yt3.googleusercontent.com/ytc/AIdro_kgkVXmEB0rkwrKywUr0mB_QjOjhw4oWOFkkA7NynlE9sg=s160-c-k-c0x00ffffff-no-rj", 
     color: "#002FA7" 
   },
   "剣持刀也": { 
-    icon: "https://pbs.twimg.com/profile_images/1642185352516612104/aB__Rgos_400x400.jpg", 
+    icon: "https://yt3.googleusercontent.com/SYp2K7WUSmClwK-zWThT1dPtSY0o0Y_CqP4dtgs8scezlXXzP0HjEo9aoLtdIyXuWFq-rk1B-g=s160-c-k-c0x00ffffff-no-rj", 
     color: "#A590AF" 
   },
   "鈴鹿詩子": { 
-    icon: "https://pbs.twimg.com/profile_images/1501543051315265536/e1TsaSem_400x400.jpg", 
+    icon: "https://yt3.googleusercontent.com/2Cf2JpP4QbGb9LTpVkpyo9Iw14k22x_RqEFTCq8HB4qG0QKeDbLESUZ-sTXcDGcUb05YC2rT=s160-c-k-c0x00ffffff-no-rj", 
     color: "#FA4F62" 
   },
   "伏見ガク": { 
-    icon: "https://pbs.twimg.com/profile_images/1642157502900101120/0KNELj_O_400x400.jpg", 
+    icon: "https://yt3.googleusercontent.com/ytc/AIdro_kkT3jDljNPbm4xkVN6CEdPkO-nvWoAoDehkcJvdLcql8I=s160-c-k-c0x00ffffff-no-rj", 
     color: "#FFCB5B" 
   },
   "文野環": { 
-    icon: "https://pbs.twimg.com/profile_images/1909393451747360768/eJLb8OwB_400x400.jpg", 
+    icon: "https://yt3.googleusercontent.com/ytc/AIdro_mjSaVlccpu6iQcJbYINpySyazda75B1MV8jEs8GZBwxf4=s160-c-k-c0x00ffffff-no-rj", 
     color: "#EBDDB4" 
   },
    "物述有栖": { 
-    icon: "https://pbs.twimg.com/profile_images/1140763523221319680/hwigf250_400x400.jpg", 
+    icon: "https://yt3.googleusercontent.com/ytc/AIdro_m3UXmxLT0bzTl7bRPXa1Z5bBEVg_k9G_O2f1PUunG5Ug=s160-c-k-c0x00ffffff-no-rj", 
     color: "#81D4E2" 
   },
   "森中花咲": { 
-    icon: "https://pbs.twimg.com/profile_images/2039219243192066048/TkD4CNYz_400x400.jpg", 
+    icon: "https://yt3.googleusercontent.com/EXBjQH5v-JvT72a9QXQW-A_ywu_AiZIJ3kVjKJDLlaiS09nUGKOcdpM47lh--b6rA5wQccN53g=s160-c-k-c0x00ffffff-no-rj", 
     color: "#C8F39A" 
   },
   "夕陽リリ": { 
-    icon: "https://pbs.twimg.com/profile_images/1889981456619077632/Yx1e1arm_400x400.jpg", 
+    icon: "https://yt3.googleusercontent.com/-9GgFw-GtDoCu0DpaGtgzFCP0_sgQpUqhmKpqO0gV6wDglSUb44maPEiffyf07aezt-c83d5Jw=s160-c-k-c0x00ffffff-no-rj", 
     color: "#BFFFFF" 
   },
   "フレン・E・ルスタリオ": { 
-    icon: "https://pbs.twimg.com/profile_images/1774839516072988672/F5DLmFL1_400x400.jpg", 
+    icon: "https://yt3.googleusercontent.com/ytc/AIdro_kY5Q-Wbbkj21heUheTG1mBKz7h0lqbXa2zxFau7dkFwA=s160-c-k-c0x00ffffff-no-rj", 
     color: "#EC1D2F" 
   },
-   "海妹四葉": { 
-    icon: "https://pbs.twimg.com/profile_images/1743485706885079040/Oy0Ne3BJ_400x400.png", 
-    color: "#FFE632" 
-  },
   "加賀美ハヤト": { 
-    icon: "https://pbs.twimg.com/profile_images/1907086617971765248/Wm4O-t65_400x400.jpg", 
+    icon: "https://yt3.googleusercontent.com/4uQBqk-Qalhhr1k-oLOWoJyyTRDpCMw1FG1gVBY4LaEXL6UTFm5Txf8sm-mbqpLoPxddVKL80g=s160-c-k-c0x00ffffff-no-rj", 
     color: "#B9ADB9" 
   },
    "早乙女ベリー": { 
-    icon: "https://pbs.twimg.com/profile_images/1823270934045986816/747eEwpg_400x400.jpg", 
+    icon: "https://yt3.googleusercontent.com/pDQM3ASuO8uz1B8DGb5J56q2w833A9fse9MZoNJB2jVHIalKR7CCAjQ3Y60iVpZlCF0veC8NaA=s160-c-k-c0x00ffffff-no-rj", 
     color: "#DF6D7C" 
   },
   "田中ヒメ": { 
@@ -253,199 +249,181 @@ const singerData = {
     color: "#0000FF" 
   },
   "火威青": { 
-    icon: "https://pbs.twimg.com/profile_images/1955109897001115648/FSyePwHI_400x400.jpg", 
+    icon: "https://yt3.googleusercontent.com/nVC4JesCnpLsaI14cM-c3PSecCq9MvnSiLk4V-MuLrY_OL9UYRXnXFUUUy-bCn4iub7j4V0ZOA=s160-c-k-c0x00ffffff-no-rj", 
     color: "#1d3467" 
   },
   "狂蘭メロコ": { 
-    icon: "https://pbs.twimg.com/profile_images/2039307526949457920/e7COIll__400x400.jpg", 
-    color: "#A09BD8" 
+    icon: "https://yt3.googleusercontent.com/uG2BEQsDqq-aTIbff80d7THTDR2et9iQcyAu0FdLRM5rAK6p3QWmSu0zX9u17_q9W3xfgnZn=s160-c-k-c0x00ffffff-no-rj",
   },
   "榊ネス": { 
-    icon: "https://pbs.twimg.com/profile_images/1819605676936908808/px6MOKaK_400x400.jpg", 
+    icon: "https://yt3.googleusercontent.com/DdXSgvqpRZij5FeUtkUKgTjj6hpN-sbraFaLcbWxRAinCBEdS3LJ9j9wEc3NaC9xTenLdptXVg=s160-c-k-c0x00ffffff-no-rj", 
     color: "#C2AAE6" 
   },
   "五十嵐梨花": { 
-    icon: "https://pbs.twimg.com/profile_images/2039195228922691584/A53ZwG0H_400x400.jpg", 
+    icon: "https://yt3.googleusercontent.com/eEQ47Y7htFzPBeN0ijDNg-u0fCVYkFYKC7Ji4oYKcC725_aVx4jW8w9YKLtJrBJQTviOOivjEg=s160-c-k-c0x00ffffff-no-rj", 
     color: "#FF8C3C"
     },
    "夢追翔": { 
-    icon: "https://pbs.twimg.com/profile_images/1774787418602020864/_pf1JQjF_400x400.jpg", 
+    icon: "https://yt3.googleusercontent.com/ytc/AIdro_nC1vZQji-GXgqRtVNm5JtAvoHeVROcemv0BfmNDvECiA=s160-c-k-c0x00ffffff-no-rj", 
     color: "#AC324B"
     }, 
     "小清水透": { 
-    icon: "https://pbs.twimg.com/profile_images/1906937335734018048/fA4n6FWO_400x400.jpg", 
+    icon: "https://yt3.googleusercontent.com/_NbxY0LXXt_9V71OMoUPaAOSWa9vrdXhxGlLewxfHh8sHTVN84me6ZKDql1CewrQR-vM1-WngEo=s160-c-k-c0x00ffffff-no-rj", 
     color: "#CDA5FF" 
     },
     "奈羅花": { 
-    icon: "https://pbs.twimg.com/profile_images/1580178761689235456/agUn3KyJ_400x400.jpg", 
+    icon: "https://yt3.googleusercontent.com/ytc/AIdro_na_USEtrGr4vhsegXHGccHyx4p10svz69qEfWDYhQnS3k=s160-c-k-c0x00ffffff-no-rj", 
     color: "#A02655" 
     },
     "緋八マナ": { 
-    icon: "https://pbs.twimg.com/profile_images/1964431724580151296/Uw2Av4us_400x400.jpg", 
+    icon: "https://yt3.googleusercontent.com/k1aBj2y8MU03gU5RXhHDN_J7ou1otAfxWhqAUTfad04RYYirsErlS5OufFrhgnbRAY7H8aw8fw=s160-c-k-c0x00ffffff-no-rj", 
     color: "#64C8F0" 
     },
     "伊波ライ": { 
-    icon: "https://pbs.twimg.com/profile_images/1922791072003977216/2XeqPkDX_400x400.jpg", 
+    icon: "https://yt3.googleusercontent.com/eu_JpkZlswVvvT-d_mkQEP-SIv4Z31zM04ZOxT2scQFneMUjGGbQ6h9snLC39G8F2CcfVL9bndQ=s160-c-k-c0x00ffffff-no-rj", 
     color: "#DCFF50" 
     },
     "壱百満天原サロメ": { 
-    icon: "https://pbs.twimg.com/profile_images/2039370001510264833/Pnj66iZP_400x400.jpg", 
+    icon: "https://yt3.googleusercontent.com/NyYcHZHhIn7uOI6F3ej5GSp2C2pTGVZCvAP9PMTcJ21Mv9oCnX57luY33HQhtWvwjp9bWSicyQ=s160-c-k-c0x00ffffff-no-rj", 
     color: "#CD3796" 
     },
      "早瀬走": { 
-    icon: "https://pbs.twimg.com/profile_images/2039181533786124289/F_KdUfLL_400x400.jpg", 
+    icon: "https://yt3.googleusercontent.com/rpSfCVJVVHUf4J8R654eRKxDnWF_jLu_IUuihNecmH5hT38_eAQTHd-LYHEmlWM-8S_ZJwMPVvo=s160-c-k-c0x00ffffff-no-rj", 
     color: "#AA7BE8" 
     },
      "星導ショウ": { 
-    icon: "https://pbs.twimg.com/profile_images/1955585185556422656/Q41NyNCR_400x400.png", 
+    icon: "https://yt3.googleusercontent.com/c6WtGLZBsH2vt2NMenfAhg0JQFVzdkirDVDyLJhCbWXDUSytE1fWj_KzyPT3AyEIpsK4xfpl1yo=s160-c-k-c0x00ffffff-no-rj", 
     color: "#A58CDC" 
     },
      "ラトナ・プティ": { 
-    icon: "https://pbs.twimg.com/profile_images/1768278794719424512/OWbV5Fe5_400x400.jpg", 
+    icon: "https://yt3.googleusercontent.com/ytc/AIdro_mX9S_nkRRv8Mk7hqcb_S4c4awLoeI0mIbZRQWMoO3ox9I=s160-c-k-c0x00ffffff-no-rj", 
     color: "#F36C21" 
     },
      "アルス・アルマル": { 
-    icon: "https://pbs.twimg.com/profile_images/2039453277847539713/QZJI4Umo_400x400.jpg", 
+    icon: "https://yt3.googleusercontent.com/xXPoojHtlJiAwVLth6LzV6Yc6qkOrMURwGTp2izbMrrY19KR4gvMcx6I4Dp4hJUKrlMguubfQA=s160-c-k-c0x00ffffff-no-rj", 
     color: "#7FD6E2" 
     },
  "叢雲カゲツ": { 
-    icon: "https://pbs.twimg.com/profile_images/1690628824508334080/UFuZUaxr_400x400.jpg", 
+    icon: "https://yt3.googleusercontent.com/ccsV50VKchjBHrGbVhni0RklmLctZzgQHXGcH5WgVgjzDF_DlyLwVUWOaiWfqbnAzVTvXM-ycA=s160-c-k-c0x00ffffff-no-rj", 
     color: "#6EB487" 
     },
      "レヴィ・エリファ": { 
-    icon: "https://pbs.twimg.com/profile_images/1907040983046602752/6RQRkEMK_400x400.jpg", 
+    icon: "https://yt3.googleusercontent.com/qIxaV0ZDwcFuWFF30eqKgnOLzoAlDF0syhRJC-k2DhfSCAbk1i4x6UhNRcBHGdhFjfXLWrbwbA=s160-c-k-c0x00ffffff-no-rj", 
     color: "#FF5A00" 
     },
      "魁星": { 
-    icon: "https://pbs.twimg.com/profile_images/1818483185803837444/IabLfdfS_400x400.jpg", 
+    icon: "https://yt3.googleusercontent.com/MskKAUPlGD8_PrThxhgOzhoMh-AC0CCdxREfPNeab4m7IiMzAKmZlrAL6m2DT6l5r6JcguysaA=s160-c-k-c0x00ffffff-no-rj", 
     color: "#0C6F72" 
     },
      "綺沙良": { 
-    icon: "https://pbs.twimg.com/profile_images/2069903904813531136/-9nu1gxs_400x400.jpg", 
+    icon: "https://yt3.googleusercontent.com/2JXV_c9_Fw9_19LZykzhdohREdfh9fAG73y_P0YW3nbzbjdDKhDh97N3z5kHdhFFaer0H2bk=s160-c-k-c0x00ffffff-no-rj", 
     color: "#846FC7" 
     },
      "栞葉るり": { 
-    icon: "https://pbs.twimg.com/profile_images/1774759942827941888/vTifs6KU_400x400.png", 
-    color: "#2887FF" 
+    icon: "https://yt3.googleusercontent.com/A5VkQ-3F9Ibun0t22tE6Gd9WjGWN3g5cyup2h9I7b4BxE_i9Kk0ZMf-7QRmoCIiUnHk-D_qCqg=s160-c-k-c0x00ffffff-no-rj", 
     },
      "石神のぞみ": { 
-    icon: "https://pbs.twimg.com/profile_images/1907053286634737664/SgsXvur1_400x400.jpg", 
+    icon: "https://yt3.googleusercontent.com/XxOEKuwoRXgwJI7TlGK2EiKxTiMsj0KVXxTzpQevz4ljZd8Bfr8m9gc-KKCzy0fdmnT4hcuUoFw=s160-c-k-c0x00ffffff-no-rj", 
     color: "#E6325F" 
     },
      "小柳ロウ": { 
-    icon: "https://pbs.twimg.com/profile_images/1896530728017702913/EnkGuGDY_400x400.jpg", 
+    icon: "https://yt3.googleusercontent.com/lINArwNssLkTikpY-w6FX9R75bWw-5esiwcl80deu7wDcQ-UR8yFGwIODK_e5P0zOya_lhCoTw=s160-c-k-c0x00ffffff-no-rj", 
     color: "#5A5FAA" 
     },
     "レオス・ヴィンセント": { 
-    icon: "https://pbs.twimg.com/profile_images/1543969072752529414/88MM19b3_400x400.jpg", 
+    icon: "https://yt3.googleusercontent.com/uzScWSzhSMgT_47g_vDMnycVhkg54EMNLhvHu8dzQqz-k5EdOIce2MCLT5OyeKZAXemj0vTRQQ=s160-c-k-c0x00ffffff-no-rj", 
     color: "#234A87" 
     },
     "オリバー・エバンス": { 
-    icon: "https://pbs.twimg.com/profile_images/2039270378665861120/ERlUXBPD_400x400.jpg", 
+    icon: "https://yt3.googleusercontent.com/pwYpjeLgDelm7RdI-mOTv1sWbOalyDvdz-fQYRMiWVUOb81nDV38Bg0ave8Rnk80XZMMsD5xARI=s160-c-k-c0x00ffffff-no-rj", 
     color: "#BCC37E" 
     },
     "轟京子": { 
-    icon: "https://pbs.twimg.com/profile_images/2039313787959058432/AqAT7X7D_400x400.jpg", 
+    icon: "https://yt3.googleusercontent.com/C4O01XTyxxXUAIW-KdXxoeuLZVpcgFheQ_KaS8fpLyRbuqnD1yeRt_ewP5KZ5_j3fyJEBAd8vTg=s160-c-k-c0x00ffffff-no-rj", 
     color: "#E66186" 
     },
     "小野町春香": { 
-    icon: "https://pbs.twimg.com/profile_images/1906905615794069504/0tI5Zva5_400x400.jpg", 
+    icon: "https://yt3.googleusercontent.com/YUn1_t7bZZCnzsOs8xNStQDbT6iO1uIdiQhtKEBMbMUzZkFw8TLl4g81aH-znMXnXkZHVPap5w=s160-c-k-c0x00ffffff-no-rj", 
     color: "#FF336E" 
     },
-    "成瀬 鳴": { 
-    icon: "https://pbs.twimg.com/profile_images/1775735701910523904/AiegMdFT_400x400.jpg", 
-    color: "#E06489" 
-    },
-    "夕陽リリ": { 
-    icon: "https://pbs.twimg.com/profile_images/1889981456619077632/Yx1e1arm_400x400.jpg", 
-    color: "#BFFFFF" 
+    "成瀬鳴": { 
+    icon: "https://yt3.googleusercontent.com/4mjGmfaGkCGpP4MWPqUDlZMKiBodtlBnfR52h6D70nOERuAQnPCtlY_DcdfnZatT3uHg6WIQh7g=s160-c-k-c0x00ffffff-no-rj", 
+    color: "#E06489"  
     },
     "健屋花那": { 
-    icon: "https://pbs.twimg.com/profile_images/2039176268789477376/O9hZNGDd_400x400.jpg", 
+    icon: "https://yt3.googleusercontent.com/ytc/AIdro_n1iAdn7rwdvm6cQF28aNlJM--sYm5dvrW8PCaxarA78Nw=s160-c-k-c0x00ffffff-no-rj", 
     color: "#FF2FA2" 
     },
     "える": { 
-    icon: "https://pbs.twimg.com/profile_images/1774815104657457152/HEcyNP2e_400x400.jpg", 
+    icon: "https://yt3.googleusercontent.com/_Y4hljDfpzuiQW0gipoAr2DLpQ_ciTWK3skuUKEq2lt5EPYjSiAkgIAvtwYVDRISWn3Czu1Q=s160-c-k-c0x00ffffff-no-rj", 
     color: "#E2364F" 
     },
     "周央サンゴ": { 
-    icon: "https://pbs.twimg.com/profile_images/1290578128809504774/RRCWQb3e_400x400.jpg", 
+    icon: "https://yt3.googleusercontent.com/ytc/AIdro_lqukeXju4vDeUAm1lQYYR4fVXcy9C1BrO6ZkbGQ7uw3A=s160-c-k-c0x00ffffff-no-rj", 
     color: "#EF8468" 
     },
-     "魁星": { 
-    icon: "https://pbs.twimg.com/profile_images/1818483185803837444/IabLfdfS_400x400.jpg", 
-    color: "#0C6F72" 
-    },
      "椎名唯華": { 
-    icon: "https://pbs.twimg.com/profile_images/1907053833894957057/rY4zfjB5_400x400.jpg", 
+    icon: "https://yt3.googleusercontent.com/ytc/AIdro_lSKtnq1fRJH-om5Pbg4ob1avtD83-LWmF5RdFSucDVy1Q=s160-c-k-c0x00ffffff-no-rj", 
     color: "#F1C8DE" 
     },
      "叶": { 
-    icon: "https://pbs.twimg.com/profile_images/1642138177619243008/u4GXGFiW_400x400.jpg", 
+    icon: "https://yt3.googleusercontent.com/jqa21VQlm5H8S7h0S7flUT18lGt30ynTZPW2JUnF-ET5Wi8idRjOn6orVhsYnvIOUIzafUYa6w=s160-c-k-c0x00ffffff-no-rj", 
     color: "#ABD3D8" 
     },
      "東堂コハク": { 
-    icon: "https://pbs.twimg.com/profile_images/1688181903588032513/Oq0JMatW_400x400.jpg", 
+    icon: "https://yt3.googleusercontent.com/7DPG8oZVOcH0Z6Jv7t0bOjT7uLtM1FNcKbTHPwWBPfqfSqqJLU7whTvPp5T7PRtSwVKbO29B=s160-c-k-c0x00ffffff-no-rj", 
     color: "#EA930A" 
     },
     "赤城ウェン": { 
-    icon: "https://pbs.twimg.com/profile_images/1641251652337569793/t6EHCLr0_400x400.jpg", 
+    icon: "https://yt3.googleusercontent.com/WqcOc1fDhtgE2A6eHrZiaOWwNbH7IbaX-nv-PDd1Gk4G41wwKpc0mXCcKIWq_64uLyaGiJsMHQ=s160-c-k-c0x00ffffff-no-rj", 
     color: "#FF8C9B" 
     },
     "月ノ美兎": { 
-    icon: "https://pbs.twimg.com/profile_images/1088727022069637120/hk11wmu5_400x400.jpg", 
+    icon: "https://yt3.googleusercontent.com/hxux-a8Xfr0O0_Age9LPgRfnVwsXD1SRT-zmNIyr_0ked6CWIKPKxvKzyOfH0tLKPUEPpL-MvA=s160-c-k-c0x00ffffff-no-rj", 
     color: "#E43F3B" 
     },
     "卯月コウ": { 
-    icon: "https://pbs.twimg.com/profile_images/1022471425636978690/JRJzXlzH_400x400.jpg", 
+    icon: "https://yt3.googleusercontent.com/ytc/AIdro_njuJhXK80jNo9VI0mQYM85jsvm2A2KeIQZCWTRhyB3Ng=s160-c-k-c0x00ffffff-no-rj", 
     color: "#F9E97A" 
     },
      "葛葉": { 
-    icon: "https://pbs.twimg.com/profile_images/1135233496463491072/j61CdEPG_400x400.png", 
+    icon: "https://yt3.googleusercontent.com/ytc/AIdro_kOiA-_aFW-Qz7jxl0wCPDRAKIYL7wDIgs9-iKo7NjztcA=s160-c-k-c0x00ffffff-no-rj", 
     color: "#ACA7BB" 
     },
-    "リゼ・ヘルエスタ": { 
-    icon: "https://pbs.twimg.com/profile_images/1644181526501031938/u8YZw8ds_400x400.jpg", 
-    color: "#42FFFF" 
-    },
     "エリー・コニファー": { 
-    icon: "https://pbs.twimg.com/profile_images/1907036628629250049/7yMTK6kz_400x400.jpg", 
+    icon: "https://yt3.googleusercontent.com/ytc/AIdro_kZEuPSoymRt23AJbwV-amsCvz83W8zo1wPhM6oQWzhGQ=s160-c-k-c0x00ffffff-no-rj", 
     color: "#DAFFF9" 
     },
     "社築": { 
-    icon: "https://pbs.twimg.com/profile_images/1106218936364761089/Hxyuyvvl_400x400.png", 
+    icon: "https://yt3.googleusercontent.com/ytc/AIdro_npLeRrjNdn1QODGfIxd-DvqZMep4zCzRcxf332kKsIwaI=s160-c-k-c0x00ffffff-no-rj", 
     color: "#B6C6F2" 
     },
       "ハユン": { 
-    icon: "https://pbs.twimg.com/profile_images/2117188121024712704/vNlDwLdq_400x400.jpg", 
+    icon: "https://yt3.googleusercontent.com/PHrv5TqnPQU4Eem1WYOdW494KKAygWQ2oJmzAY0EO7TnkvD8908P5nVgt5GyPQFuR2WkMLybTw=s160-c-k-c0x00ffffff-no-rj", 
     color: "#B14D4D" 
     },
-      "樋口楓": { 
-    icon: "https://pbs.twimg.com/profile_images/1756331331351666688/KOnQTFEf_400x400.jpg", 
-    color: "#FBAF71" 
-    },
  "皇れお": { 
-    icon: "https://pbs.twimg.com/profile_images/2039332726357266432/CtLf2b-j_400x400.jpg", 
+    icon: "https://yt3.googleusercontent.com/X11Qo4_S477NtegKF06a2e7X8hi5jg3MTDWUHgJ5Uz9sEVyAfWlq7YmZjwsC8TGka35bo5Bt=s160-c-k-c0x00ffffff-no-rj", 
     color: "#EEB1CC" 
     },
  "フィナーナ 竜宮": { 
-    icon: "https://pbs.twimg.com/profile_images/2123801754349228032/7WpGbn7M_400x400.jpg", 
+    icon: "https://yt3.googleusercontent.com/xXO6UqEUCfXxrY16021Fjy6SQxv8GnPTOR_JilIwHE21yunBzMbmp4MEJEps4GOEMKZ6TvBI=s160-c-k-c0x00ffffff-no-rj", 
     color: "#35D9AD" 
     },
      "エリーラ ペンドラ": { 
-    icon: "https://pbs.twimg.com/profile_images/1931482978665795584/Bs_3hdNF_400x400.jpg", 
+    icon: "https://yt3.googleusercontent.com/JCyRLd80Znc5g28VztowNaT537HODqR_MbIVvwp_QfFials0GWjNXTrEI7HqqtJdmLe2s7iPKg=s160-c-k-c0x00ffffff-no-rj", 
     color: "#95C8D8" 
     },
      "ミリー・パフェ": { 
-    icon: "https://pbs.twimg.com/profile_images/2131649241642659841/_amUsrbj_400x400.jpg", 
+    icon: "https://yt3.googleusercontent.com/XAVW0LNleQkCRkQijHuHpBpHPzM3yEQIaMID3AT_Og2UNEUI9ANCgNfoIza8J0ycvBu0m2Al5bQ=s160-c-k-c0x00ffffff-no-rj", 
     color: "#FEBC87" 
     },
      "ルカ・カネシロ": { 
-    icon: "https://pbs.twimg.com/profile_images/1776021216094248960/LlIsqSfF_400x400.jpg", 
+    icon: "https://yt3.googleusercontent.com/103XpMqHLYhBZRaJCR05-ioI8c70ZeTFTebb-22u9s88UYbki4WJIFOes6VY7X62Y8-St0_CGUU=s160-c-k-c0x00ffffff-no-rj", 
     color: "#D4AF37" 
     },
      "ヴォックス・アクマ": { 
-    icon: "https://pbs.twimg.com/profile_images/2041036705554137088/sKDkz16u_400x400.jpg", 
+    icon: "https://yt3.googleusercontent.com/GMGrguAyJ7owIQ8_Z6S_gdiN0vcFoogRjo93JRHSc2qdaXdXYZ1FUNlSgAt8KltmedNtC7dF=s160-c-k-c0x00ffffff-no-rj", 
     color: "#960018" 
     },
      "浮奇・ヴィオレタ": { 
@@ -2350,7 +2328,7 @@ tags: ["コラボ", "コーラス/演奏"],
     title: "ドクター＝ファンクビート",
     artist: "nyanyannya feat.レオス・ヴィンセント",
     date: "2023-01-18",
-    singers: ["渡会雲雀","レオス・ヴィンセント","壱百満天原サロメ","四季凪アキラ","セラフ・ダズルガーデン","オリバー・エバンス","轟京子","小野町春香","成瀬 鳴",,"天ヶ瀬むゆ","夕陽リリ","天宮こころ","健屋花那","える","エリー・コニファー"],
+    singers: ["渡会雲雀","レオス・ヴィンセント","壱百満天原サロメ","四季凪アキラ","セラフ・ダズルガーデン","オリバー・エバンス","轟京子","小野町春香","成瀬鳴",,"天ヶ瀬むゆ","夕陽リリ","天宮こころ","健屋花那","える","エリー・コニファー"],
     tags: ["コラボ","コーラス/演奏"],
     youtube: "https://youtu.be/X4IvjtfivNk?si=5MZAcsVhY2mpKKOD"
   },
