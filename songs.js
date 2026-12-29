@@ -3940,7 +3940,13 @@ youtube: "",
   tags: ["歌ってみた","コラボ","再生リスト未追加"],
     youtube: "https://youtu.be/BWpjj4fbIGg?si=mW10mdAyeUVJ-36Y",
 },
-
+  title:"brave heart",
+    artist: "KANA-BOON",
+    date: "2025-02-13",
+   singers: ["渡会雲雀"],
+  tags: ["歌枠"],
+    youtube: "https://www.youtube.com/live/0aFoYjn4KxQ?si=OdojA7O8Dh7aZ5IA&t=3349",
+},
 
 
 
